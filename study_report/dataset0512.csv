@@ -1,0 +1,37 @@
+Timestamp,age_group,prototype,location,gen_frequency,gen_easy,gen_confident,gen_like,nav_easy,nav_effort,,nav_like,nasa_mental,nasa_physical,nasa_rush,nasa_success,nasa_performance,nasa_annoyed,gen_explain,round,tester_num,duration,clicks,,,
+Timestamp,What age group are you in?,Which app version have you tested? A or B?,Have you tested with us guiding (in-person testing) or without us guiding (remote testing),I think that I would like to use this app frequently.,I found the app's features easy to understand and use.,I felt confident navigating through the app now without assistance.,Name one thing you like or dislike about the app in general,The app's navigation was straightforward and easy to follow.,The layout of the app minimized the effort required to manage tasks.,The use of hamburger menu on the top right (version A) or tabs on the bottom (version B) improved the app's usability.,Name one thing you like or dislike about the navigation and layout of the app,"How mentally demanding was the task?
+(give a number between 1 & 20)","How physically demanding was the task?
+(give a number between 1 & 20)","How hurried or rushed was the pace of the task?
+(give a number between 1 & 20)","How successful were you in accomplishing what
+you were asked to do?
+(give a number between 1 & 20)","How hard did you have to work to accomplish
+your level of performance?
+(give a number between 1 & 20)","How insecure, discouraged, irritated, stressed,
+and annoyed were you?
+(give a number between 1 & 20)",Do you think you could explain how to use this app easily to a friend?,"Which round of testing?
+1: This is my first time testing
+2: I have tested a prototype already",Tester Number (the number you used for the login),Duration (s),Total number of clicks,Start time (in seconds) (only for help),End time (in seconds) (only for help),
+11/30/2024 17:38:45,50-60,B,In-person,3,7,3,"That you can not press longer on a task to edit it, but have to click it. Also that you can not move it to another goal.",2,5,,Can not put task into another goal.,15,1,5,15,5,2,7,1,11,197,38,,,25
+11/30/2024 17:52:04,50-60,A,In-person,2,4,2,"No navigation bar, hamburger button is weird and hard to use.",5,6,,Hamburger button.,5,1,3,15,2,3,6,2,12,128,33,,,27
+11/30/2024 20:52:39,50-60,A,In-person,1,2,4,Too empty :(,3,2,,Es könnte mehr Vorschläge zum auswählen haben,4,1,3,10,5,15,1,1,13,260,57,,,27
+11/30/2024 21:03:40,50-60,B,In-person,3,3,4,Es könnte lebendiger gestaltet sein.,5,3,,Taskluste unten hat geholfen dich besser zurecht zu ginden.,5,3,8,15,3,3,5,2,14,131,47,,,25
+12/2/2024 11:28:37,20-30,A,In-person,4,2,5,There should be a little circle with a number in the middle that shows if and how many invutes you have :),5,3,,I didn't not understand why I had to move a task out to say that it was completed,15,1,4,15,5,18,4,1,15,149,49,,,26
+12/2/2024 11:33:31,20-30,B,In-person,6,6,5,I don't understand why I need to say how mentaly challanging it was (load),5,4,,The invites are easier to be seen compared to prototyp A which made me very happy :),5,1,4,5,2,8,5,2,16,125,41,,,24
+12/1/2024 13:51:47,40-50,B,In-person,6,7,6,task tree,6,6,,,1,1,1,1,1,1,5,1,21,362,37,0,362,
+12/1/2024 13:59:23,40-50,A,In-person,6,6,7,task tree,7,7,,,1,1,1,1,1,1,7,2,22,223,35,0,223,
+12/1/2024 19:02:23,50-60,B,In-person,4,4,5,Easy to navigate ,6,5,,Takes time to understand the navigation,5,2,5,15,5,2,4,1,23,210,32,0,210,
+12/1/2024 19:08:50,50-60,A,In-person,4,6,7,Easy to navigate,6,5,,Nothing,2,2,3,18,3,3,6,2,24,180,35,0,180,
+11/29/2024 20:50:24,10-20,A,In-person,5,5,7,like: Menu layout,6,4,,"Dislike: extra step of having to move tasks into the ""task pool""",1,1,3,18,5,10,6,1,31,146,40,10,156,
+11/29/2024 20:57:35,10-20,B,In-person,6,5,6,,5,5,,dislike: taskpool and task tree layout ( moving tasks to right place),2,1,3,12,5,8,4,2,32,153,40,0,153,
+12/1/2024 10:30:17,20-30,B,Remote,2,3,3,"Like: Its a clean UI with the main navigations at the bottom of the screen allowing for easy access. Dislike: Some selections were indicated with a 'tick', but the non-selections had a border around them. It is more intuitive to have both or only one of them.",5,5,,I like that the navigation is at the bottom of the phone screen,2,1,1,20,2,5,5,1,33,190,43,180,370,
+12/1/2024 10:38:49,20-30,A,Remote,3,4,5,I dislike that I need to always go the side panel to access different features. Especially considering that the number of features in the app are not many.,5,2,,"I dislike having to go to the sidepanel to navigate. Within categories, however, the app is well laid out. It is accessible from the bottom and intuitive to use. The only concern with the remaining parts is the button that one selects for priority. It seems like a selection is marked with a tick while the others are bordered.",1,1,1,20,1,2,5,2,34,100,36,,,
+12/1/2024 23:22:48,50-60,B,In-person,1,2,3,,3,1,,,5,5,5,5,10,1,2,1,35,580,44,40,610,
+12/1/2024 23:29:51,50-60,A,In-person,1,3,3,,3,3,,,3,2,3,10,5,2,2,2,36,260,44,10,270,
+11/30/2024 20:42:38,50-60,B,In-person,4,5,5,intuitive,5,5,,Difference between task tree and task pool is not intuitive and clear,1,1,1,15,4,5,4,1,43,326,44,70,396,
+11/30/2024 20:52:51,50-60,A,In-person,5,5,5,intuitive,5,5,,Difference between Task Pool and Task Tree not clear,1,1,1,20,1,3,5,2,44,230,51,0,230,
+11/30/2024 21:14:21,10-20,A,In-person,2,2,2,,2,5,,,5,1,1,10,5,5,2,1,45,330,46,20,350,
+11/30/2024 22:50:32,10-20,B,In-person,1,5,5,,4,2,,,1,1,1,9,10,1,7,2,46,340,40,0,340,
+12/4/2024 18:07:48,10-20,A,In-person,5,6,6,First time I read task tree I didnt understand the meaning of it.,7,6,,Menu could be easier/faster to access.,1,1,3,20,1,3,7,1,2,221,29,,,
+12/4/2024 18:20:16,10-20,B,In-person,6,6,7,I like the design.,7,7,,The big + is a nice indicator.,1,1,1,20,1,1,7,2,4,168,25,,,
+12/4/2024 18:47:40,50-60,A,In-person,4,2,4,I like that there the page is not overloaded,4,6,,l like that it is not overloaded,15,1,10,10,10,5,3,1,5,342,59,,,
+12/4/2024 18:56:31,50-60,B,In-person,4,5,5,easy to use,5,6,,easy to use,15,1,10,10,15,5,5,2,6,197,32,,,

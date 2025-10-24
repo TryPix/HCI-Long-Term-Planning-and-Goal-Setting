@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "267854169623",
+    "project_id": "loadlift-24ad4",
+    "storage_bucket": "loadlift-24ad4.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:267854169623:android:eedee177cc8ee0c425be52",
+        "android_client_info": {
+          "package_name": "com.example.hi_fidelity_prototype"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCL8vnMUs8QB-lQyM9M9Vfd5hl-UIrwRFM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
